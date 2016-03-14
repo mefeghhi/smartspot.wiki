@@ -1,0 +1,1 @@
+<img src="https://github.com/mefeghhi/smartspot/blob/master/Documentation/images/domain_model.png" width="500px;"/>
